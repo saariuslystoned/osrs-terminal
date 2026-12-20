@@ -193,6 +193,10 @@ On the next RuneLite launch, `RuneLiteRpcPlugin` writes `~/.runelite/osrs-termin
 - **Token isolation**: Plugin bearer token stored atomically in a `0600` file and verified in constant time on all `/v1/*` routes.
 - **Zero credential/account leakage**: Never reads credentials, tokens, `JX_*` env vars, or `credentials.properties`; WikiSync usernames and non-system chat channels are excluded by default.
 
+## Open Dataset (`182,676` Turns)
+
+Pair `osrs-terminal` with our open Apache-2.0 action-selection & trajectory dataset on Hugging Face: **[`freesilicon/osrs-agent-corpus`](https://huggingface.co/datasets/freesilicon/osrs-agent-corpus)** (includes a 1-command local scrubber + Hugging Face PR contributor CLI for `osrs-terminal`, [`osrs-player`](https://github.com/saariuslystoned/osrs-player), and zero-risk [`osrs-twin`](https://github.com/saariuslystoned/osrs-twin) trajectories).
+
 ## Verification
 
 ```bash
