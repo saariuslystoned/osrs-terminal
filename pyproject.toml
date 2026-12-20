@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osrs-terminal"
+version = "0.3.12"
+description = "Read-only Old School RuneScape terminal HUD, CLI, local JSON-RPC/MCP server, and RuneLite RPC plugin"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+osrs-term = "osrs_terminal.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+osrs_terminal = ["data/*.json"]

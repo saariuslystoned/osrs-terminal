@@ -1,0 +1,71 @@
+plugins {
+    id 'java'
+}
+
+group = 'co.saari.osrsterminal'
+version = '0.3.12'
+
+repositories {
+    mavenLocal()
+    maven {
+        url = 'https://repo.runelite.net'
+        content {
+            includeGroupByRegex('net\\.runelite.*')
+        }
+    }
+    mavenCentral()
+}
+
+def runeLiteVersion = providers.gradleProperty('runeLiteVersion').getOrElse('latest.release')
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}
+
+dependencies {
+    compileOnly group: 'net.runelite', name: 'client', version: runeLiteVersion
+    testImplementation group: 'net.runelite', name: 'client', version: runeLiteVersion
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release.set(11)
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+        exceptionFormat = 'full'
+    }
+}
+
+tasks.named('jar') {
+    archiveBaseName.set('osrs-terminal-rpc')
+    manifest {
+        attributes(
+            'Implementation-Title': 'OSRS Terminal RPC Plugin',
+            'Implementation-Version': project.version
+        )
+    }
+}
+
+// Explicit opt-in task to copy the built sideload JAR into the RuneLite Development profile.
+// Never invoked by `build`, `test`, or `jar`.
+tasks.register('installDevSideload', Copy) {
+    group = 'distribution'
+    description = 'Copies the built plugin JAR into the RuneLite Development sideloaded-plugins directory (opt-in).'
+    dependsOn tasks.named('jar')
+    def defaultDir = new File(
+        System.getProperty('user.home'),
+        'Library/Application Support/FreeRunescape/RuneLite Development/.runelite/sideloaded-plugins'
+    )
+    def targetDir = providers.gradleProperty('devSideloadDir')
+        .map { new File(it) }
+        .getOrElse(defaultDir)
+    from(tasks.named('jar').flatMap { it.archiveFile })
+    into(targetDir)
+}

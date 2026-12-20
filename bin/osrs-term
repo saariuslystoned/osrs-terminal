@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+"""Executable wrapper for `osrs-terminal` (`bin/osrs-term`)."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+_SRC_DIR = str(_REPO_ROOT / "src")
+if _SRC_DIR not in sys.path:
+    sys.path.insert(0, _SRC_DIR)
+
+from osrs_terminal.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())

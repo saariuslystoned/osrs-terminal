@@ -1,0 +1,2858 @@
+{
+  "ardougne": {
+    "name": "Ardougne",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4458,
+        "complete_min": 1,
+        "reward_varbit": 4499,
+        "tasks": [
+          {
+            "label": "Aleck's Hunter Emporium",
+            "varp": 1196,
+            "bit": 11
+          },
+          {
+            "label": "Identify Sword",
+            "varp": 1196,
+            "bit": 7
+          },
+          {
+            "label": "Fishing Trawler",
+            "varp": 1196,
+            "bit": 5
+          },
+          {
+            "label": "Pet Insurance",
+            "varp": 1196,
+            "bit": 12
+          },
+          {
+            "label": "Restore Prayer",
+            "varp": 1196,
+            "bit": 4
+          },
+          {
+            "label": "Sell Silk",
+            "varp": 1196,
+            "bit": 2
+          },
+          {
+            "label": "Steal Cake",
+            "varp": 1196,
+            "bit": 1
+          },
+          {
+            "label": "Essence Mine",
+            "varp": 1196,
+            "bit": 0
+          },
+          {
+            "label": "Combat Camp",
+            "varp": 1196,
+            "bit": 6
+          },
+          {
+            "label": "Wilderness Lever",
+            "varp": 1196,
+            "bit": 9
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4459,
+        "complete_min": 1,
+        "reward_varbit": 4500,
+        "tasks": [
+          {
+            "label": "Fairy Ring to Unicorn Pen",
+            "varp": 1196,
+            "bit": 13
+          },
+          {
+            "label": "Yanille Wall Grapple",
+            "varp": 1196,
+            "bit": 14
+          },
+          {
+            "label": "Ardougne Strawberries",
+            "varp": 1196,
+            "bit": 15
+          },
+          {
+            "label": "Teleport to Ardougne",
+            "varp": 1196,
+            "bit": 16
+          },
+          {
+            "label": "Castle Wars Balloon",
+            "varp": 1196,
+            "bit": 17
+          },
+          {
+            "label": "Claim Sand",
+            "varp": 1196,
+            "bit": 18
+          },
+          {
+            "label": "Fishing Platform",
+            "varp": 1196,
+            "bit": 19
+          },
+          {
+            "label": "Pickpocket Master Farmer",
+            "varp": 1196,
+            "bit": 20
+          },
+          {
+            "label": "Cave Nightshade",
+            "varp": 1196,
+            "bit": 21
+          },
+          {
+            "label": "Kill Swordchick",
+            "varp": 1196,
+            "bit": 23
+          },
+          {
+            "label": "Iban Upgrade",
+            "varp": 1196,
+            "bit": 24
+          },
+          {
+            "label": "Fairy Ring to Necromancer Tower",
+            "varp": 1196,
+            "bit": 25
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4460,
+        "complete_min": 1,
+        "reward_varbit": 4501,
+        "tasks": [
+          {
+            "label": "Recharge Jewelry",
+            "varp": 1196,
+            "bit": 26
+          },
+          {
+            "label": "Magic Guild",
+            "varp": 1196,
+            "bit": 27
+          },
+          {
+            "label": "Stealing from Ardougne Royalty",
+            "varp": 1196,
+            "bit": 28
+          },
+          {
+            "label": "Monkey in a Cage",
+            "varp": 1196,
+            "bit": 29
+          },
+          {
+            "label": "Teleport to Watchtower",
+            "varp": 1196,
+            "bit": 30
+          },
+          {
+            "label": "Red Salamander",
+            "varp": 1196,
+            "bit": 31
+          },
+          {
+            "label": "Tree Gnome Village Palm Tree",
+            "varp": 1197,
+            "bit": 0
+          },
+          {
+            "label": "Monastery Poison Ivy",
+            "varp": 1197,
+            "bit": 1
+          },
+          {
+            "label": "Mithril Platebody",
+            "varp": 1197,
+            "bit": 2
+          },
+          {
+            "label": "Yanille POH",
+            "varp": 1197,
+            "bit": 3
+          },
+          {
+            "label": "Smith Dragon Square in West Ardougne",
+            "varp": 1197,
+            "bit": 4
+          },
+          {
+            "label": "Craft Death Runes",
+            "varp": 1197,
+            "bit": 5
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4461,
+        "complete_min": 1,
+        "reward_varbit": 4502,
+        "tasks": [
+          {
+            "label": "Fishing Trawler Manta Ray",
+            "varp": 1197,
+            "bit": 6
+          },
+          {
+            "label": "Yanille Agility Dungeon",
+            "varp": 1197,
+            "bit": 7
+          },
+          {
+            "label": "Pickpocket Hero",
+            "varp": 1197,
+            "bit": 9
+          },
+          {
+            "label": "Rune Crossbow in Yanille / Witchaven",
+            "varp": 1197,
+            "bit": 8
+          },
+          {
+            "label": "Imbued Salve Amulet",
+            "varp": 1197,
+            "bit": 10
+          },
+          {
+            "label": "Ardougne Torstol",
+            "varp": 1197,
+            "bit": 11
+          },
+          {
+            "label": "Ardougne Rooftop Agility",
+            "varp": 1197,
+            "bit": 12
+          },
+          {
+            "label": "Ice Barrage in Castle Wars",
+            "varp": 1197,
+            "bit": 13
+          }
+        ]
+      }
+    }
+  },
+  "desert": {
+    "name": "Desert",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4483,
+        "complete_min": 1,
+        "reward_varbit": 4523,
+        "tasks": [
+          {
+            "label": "Golden Warbler",
+            "varp": 1198,
+            "bit": 1
+          },
+          {
+            "label": "Five clay",
+            "varp": 1198,
+            "bit": 2
+          },
+          {
+            "label": "Kalphite Hive",
+            "varp": 1198,
+            "bit": 3
+          },
+          {
+            "label": "Enter the Desert Dressed Appropriately",
+            "varp": 1198,
+            "bit": 4
+          },
+          {
+            "label": "Kill a Vulture",
+            "varp": 1198,
+            "bit": 5
+          },
+          {
+            "label": "Nardah Herb Cleaner",
+            "varp": 1198,
+            "bit": 6
+          },
+          {
+            "label": "Kalphite Cacti",
+            "varp": 1198,
+            "bit": 7
+          },
+          {
+            "label": "Sell Artefact",
+            "varp": 1198,
+            "bit": 8
+          },
+          {
+            "label": "First Sarcophagus",
+            "varp": 1198,
+            "bit": 9
+          },
+          {
+            "label": "Cut Desert Cacti",
+            "varp": 1198,
+            "bit": 10
+          },
+          {
+            "label": "Magic Carpet Ride",
+            "varp": 1198,
+            "bit": 11
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4484,
+        "complete_min": 1,
+        "reward_varbit": 4524,
+        "tasks": [
+          {
+            "label": "Agility Pyramid",
+            "varp": 1198,
+            "bit": 12
+          },
+          {
+            "label": "Desert Lizard",
+            "varp": 1198,
+            "bit": 13
+          },
+          {
+            "label": "Orange Salamander",
+            "varp": 1198,
+            "bit": 14
+          },
+          {
+            "label": "Phoenix Feather",
+            "varp": 1198,
+            "bit": 15
+          },
+          {
+            "label": "Magic Carpet to Uzer",
+            "varp": 1198,
+            "bit": 16
+          },
+          {
+            "label": "Eagle Travel to Desert",
+            "varp": 1198,
+            "bit": 17
+          },
+          {
+            "label": "Pray at Elidinis Statuette",
+            "varp": 1198,
+            "bit": 18
+          },
+          {
+            "label": "Combat Potion",
+            "varp": 1198,
+            "bit": 19
+          },
+          {
+            "label": "Camulet to Enakhra's Temple",
+            "varp": 1198,
+            "bit": 20
+          },
+          {
+            "label": "Visit the Genie",
+            "varp": 1198,
+            "bit": 21
+          },
+          {
+            "label": "Pollnivneach House",
+            "varp": 1198,
+            "bit": 22
+          },
+          {
+            "label": "Chop Teak at Uzer",
+            "varp": 1198,
+            "bit": 23
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4485,
+        "complete_min": 1,
+        "reward_varbit": 4525,
+        "tasks": [
+          {
+            "label": "Menaphite Thug",
+            "varp": 1198,
+            "bit": 24
+          },
+          {
+            "label": "Mine Granite",
+            "varp": 1198,
+            "bit": 25
+          },
+          {
+            "label": "Refill Waterskins",
+            "varp": 1198,
+            "bit": 26
+          },
+          {
+            "label": "Kalphite Queen",
+            "varp": 1198,
+            "bit": 27
+          },
+          {
+            "label": "Pollnivneach Rooftops",
+            "varp": 1198,
+            "bit": 28
+          },
+          {
+            "label": "Dust Devil",
+            "varp": 1198,
+            "bit": 29
+          },
+          {
+            "label": "Activate Ancient Magicks",
+            "varp": 1198,
+            "bit": 30
+          },
+          {
+            "label": "Kill Locust Rider with Keris",
+            "varp": 1198,
+            "bit": 31
+          },
+          {
+            "label": "Burn Yew on Nardah Mayor's Balcony",
+            "varp": 1199,
+            "bit": 0
+          },
+          {
+            "label": "Mithril Platebody",
+            "varp": 1199,
+            "bit": 1
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4486,
+        "complete_min": 1,
+        "reward_varbit": 4526,
+        "tasks": [
+          {
+            "label": "Bake Wild Pie",
+            "varp": 1199,
+            "bit": 2
+          },
+          {
+            "label": "Ice Barrage",
+            "varp": 1199,
+            "bit": 4
+          },
+          {
+            "label": "Dragon Darts",
+            "varp": 1199,
+            "bit": 5
+          },
+          {
+            "label": "Kalphite Queen Head",
+            "varp": 1199,
+            "bit": 6
+          },
+          {
+            "label": "Grand Gold Chest",
+            "varp": 1199,
+            "bit": 7
+          },
+          {
+            "label": "Restore 85 Prayer",
+            "varp": 1199,
+            "bit": 8
+          }
+        ]
+      }
+    }
+  },
+  "falador": {
+    "name": "Falador",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4462,
+        "complete_min": 1,
+        "reward_varbit": 4503,
+        "tasks": [
+          {
+            "label": "Family Crest",
+            "varp": 1186,
+            "bit": 0
+          },
+          {
+            "label": "Climb West Wall",
+            "varp": 1186,
+            "bit": 1
+          },
+          {
+            "label": "Sarah's Farming Shop",
+            "varp": 1186,
+            "bit": 2
+          },
+          {
+            "label": "Get A Haircut",
+            "varp": 1186,
+            "bit": 3
+          },
+          {
+            "label": "Fill Water Bucket",
+            "varp": 1186,
+            "bit": 4
+          },
+          {
+            "label": "Kill The Duck",
+            "varp": 1186,
+            "bit": 5
+          },
+          {
+            "label": "Mind Tiara",
+            "varp": 1186,
+            "bit": 6
+          },
+          {
+            "label": "To the Holy Land!",
+            "varp": 1186,
+            "bit": 7
+          },
+          {
+            "label": "Motherlode Repairs",
+            "varp": 1186,
+            "bit": 8
+          },
+          {
+            "label": "Get A Security Book",
+            "varp": 1186,
+            "bit": 9
+          },
+          {
+            "label": "Blurite Limbs",
+            "varp": 1186,
+            "bit": 10
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4463,
+        "complete_min": 1,
+        "reward_varbit": 4504,
+        "tasks": [
+          {
+            "label": "Bullseye!",
+            "varp": 1186,
+            "bit": 11
+          },
+          {
+            "label": "Yoink!",
+            "varp": 1186,
+            "bit": 12
+          },
+          {
+            "label": "Lost Elven Treasure",
+            "varp": 1186,
+            "bit": 13
+          },
+          {
+            "label": "Brain not included",
+            "varp": 1186,
+            "bit": 14
+          },
+          {
+            "label": "Mogres have layers",
+            "varp": 1186,
+            "bit": 15
+          },
+          {
+            "label": "Ahh rats..",
+            "varp": 1186,
+            "bit": 16
+          },
+          {
+            "label": "To the window.. To the wall!",
+            "varp": 1186,
+            "bit": 17
+          },
+          {
+            "label": "Cor blimey mate!",
+            "varp": 1186,
+            "bit": 18
+          },
+          {
+            "label": "Initialising...",
+            "varp": 1186,
+            "bit": 20
+          },
+          {
+            "label": "Au! I'm minin' here!",
+            "varp": 1186,
+            "bit": 21
+          },
+          {
+            "label": "To Middle Earth",
+            "varp": 1186,
+            "bit": 22
+          },
+          {
+            "label": "Snoop Loggy-log",
+            "varp": 1186,
+            "bit": 23
+          },
+          {
+            "label": "I never knew this existed",
+            "varp": 1186,
+            "bit": 24
+          },
+          {
+            "label": "Beam me up Scotty!",
+            "varp": 1186,
+            "bit": 25
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4464,
+        "complete_min": 1,
+        "reward_varbit": 4505,
+        "tasks": [
+          {
+            "label": "Do you mind?",
+            "varp": 1186,
+            "bit": 26
+          },
+          {
+            "label": "To Saradomin!",
+            "varp": 1186,
+            "bit": 27
+          },
+          {
+            "label": "Holy Moley!",
+            "varp": 1186,
+            "bit": 28
+          },
+          {
+            "label": "This ain't no dragon!",
+            "varp": 1186,
+            "bit": 29
+          },
+          {
+            "label": "Make sure to stretch!",
+            "varp": 1186,
+            "bit": 30
+          },
+          {
+            "label": "Gold Rush!",
+            "varp": 1186,
+            "bit": 31
+          },
+          {
+            "label": "The Dragon Slayer",
+            "varp": 1187,
+            "bit": 0
+          },
+          {
+            "label": "The cat burglar",
+            "varp": 1187,
+            "bit": 1
+          },
+          {
+            "label": "Praise the Lord!",
+            "varp": 1187,
+            "bit": 2
+          },
+          {
+            "label": "The Dragon Defender",
+            "varp": 1187,
+            "bit": 3
+          },
+          {
+            "label": "A snug fit",
+            "varp": 1187,
+            "bit": 4
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4465,
+        "complete_min": 1,
+        "reward_varbit": 4506,
+        "tasks": [
+          {
+            "label": "One with the wind..",
+            "varp": 1187,
+            "bit": 5
+          },
+          {
+            "label": "*Tips Fedora*",
+            "varp": 1187,
+            "bit": 6
+          },
+          {
+            "label": "Root of all magic",
+            "varp": 1187,
+            "bit": 7
+          },
+          {
+            "label": "Peak Efficiency",
+            "varp": 1187,
+            "bit": 8
+          },
+          {
+            "label": "The River Styx",
+            "varp": 1187,
+            "bit": 9
+          },
+          {
+            "label": "Pot Head",
+            "varp": 1187,
+            "bit": 10
+          }
+        ]
+      }
+    }
+  },
+  "fremennik": {
+    "name": "Fremennik",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4491,
+        "complete_min": 1,
+        "reward_varbit": 4531,
+        "tasks": [
+          {
+            "label": "Catch a Cerulean Twitch",
+            "varp": 1184,
+            "bit": 1
+          },
+          {
+            "label": "Change boots",
+            "varp": 1184,
+            "bit": 2
+          },
+          {
+            "label": "Kill 5 Rock Crabs",
+            "varp": 1184,
+            "bit": 3
+          },
+          {
+            "label": "Craft Tiara",
+            "varp": 1184,
+            "bit": 4
+          },
+          {
+            "label": "Browse Stonemason's store",
+            "varp": 1184,
+            "bit": 5
+          },
+          {
+            "label": "Collect snape grass",
+            "varp": 1184,
+            "bit": 6
+          },
+          {
+            "label": "Steal from baker's stall",
+            "varp": 1184,
+            "bit": 7
+          },
+          {
+            "label": "Fill bucket",
+            "varp": 1184,
+            "bit": 8
+          },
+          {
+            "label": "Enter troll stronghold",
+            "varp": 1184,
+            "bit": 9
+          },
+          {
+            "label": "Chop and burn",
+            "varp": 1184,
+            "bit": 10
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4492,
+        "complete_min": 1,
+        "reward_varbit": 4532,
+        "tasks": [
+          {
+            "label": "Brine Rat Slayer",
+            "varp": 1184,
+            "bit": 11
+          },
+          {
+            "label": "Travel by Eagle",
+            "varp": 1184,
+            "bit": 12
+          },
+          {
+            "label": "Mine Coal",
+            "varp": 1184,
+            "bit": 13
+          },
+          {
+            "label": "Steal Fish",
+            "varp": 1184,
+            "bit": 14
+          },
+          {
+            "label": "Travel to Miscellania",
+            "varp": 1184,
+            "bit": 15
+          },
+          {
+            "label": "Catch Snowy Knight",
+            "varp": 1184,
+            "bit": 17
+          },
+          {
+            "label": "Pet Rock",
+            "varp": 1184,
+            "bit": 18
+          },
+          {
+            "label": "Waterbirth to Lighthouse",
+            "varp": 1184,
+            "bit": 19
+          },
+          {
+            "label": "Mine Gold",
+            "varp": 1184,
+            "bit": 20
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4493,
+        "complete_min": 1,
+        "reward_varbit": 4533,
+        "tasks": [
+          {
+            "label": "Teleport to Trollheim",
+            "varp": 1184,
+            "bit": 21
+          },
+          {
+            "label": "Catch a saber-toothed kyatt",
+            "varp": 1184,
+            "bit": 23
+          },
+          {
+            "label": "Mix a Super Defense",
+            "varp": 1184,
+            "bit": 24
+          },
+          {
+            "label": "Steal from Gem Stall",
+            "varp": 1184,
+            "bit": 25
+          },
+          {
+            "label": "Craft Shield on Neitiznot",
+            "varp": 1184,
+            "bit": 26
+          },
+          {
+            "label": "Mine Adamantite on Jatizso",
+            "varp": 1184,
+            "bit": 27
+          },
+          {
+            "label": "Miscellania 100% Support",
+            "varp": 1184,
+            "bit": 28
+          },
+          {
+            "label": "Teleport to Waterbirth",
+            "varp": 1184,
+            "bit": 29
+          },
+          {
+            "label": "Free Blast Furnace",
+            "varp": 1184,
+            "bit": 30
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4494,
+        "complete_min": 1,
+        "reward_varbit": 4534,
+        "tasks": [
+          {
+            "label": "Kill Dagannoth Kings",
+            "varp": 1184,
+            "bit": 31
+          },
+          {
+            "label": "Astral Runes",
+            "varp": 1185,
+            "bit": 0
+          },
+          {
+            "label": "Dragonstone Amulet",
+            "varp": 1185,
+            "bit": 1
+          },
+          {
+            "label": "Rellekka Rooftops",
+            "varp": 1185,
+            "bit": 2
+          },
+          {
+            "label": "God Wars Generals",
+            "varp": 1185,
+            "bit": 3
+          },
+          {
+            "label": "Slay Spiritual Mage",
+            "varp": 1185,
+            "bit": 4
+          }
+        ]
+      }
+    }
+  },
+  "kandarin": {
+    "name": "Kandarin",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4475,
+        "complete_min": 1,
+        "reward_varbit": 4515,
+        "tasks": [
+          {
+            "label": "Catch a Mackerel",
+            "varp": 1178,
+            "bit": 1
+          },
+          {
+            "label": "Buy a Candle",
+            "varp": 1178,
+            "bit": 2
+          },
+          {
+            "label": "Collect 5 Flax",
+            "varp": 1178,
+            "bit": 3
+          },
+          {
+            "label": "Play the Church Organ",
+            "varp": 1178,
+            "bit": 4
+          },
+          {
+            "label": "Plant Jute",
+            "varp": 1178,
+            "bit": 5
+          },
+          {
+            "label": "Cup of Tea with Galahad",
+            "varp": 1178,
+            "bit": 6
+          },
+          {
+            "label": "Defeat Elementals",
+            "varp": 1178,
+            "bit": 7
+          },
+          {
+            "label": "Get a Pet Fish",
+            "varp": 1178,
+            "bit": 8
+          },
+          {
+            "label": "Buy Stew",
+            "varp": 1178,
+            "bit": 9
+          },
+          {
+            "label": "Talk to Sherlock",
+            "varp": 1178,
+            "bit": 10
+          },
+          {
+            "label": "Log Shortcut",
+            "varp": 1178,
+            "bit": 11
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4476,
+        "complete_min": 1,
+        "reward_varbit": 4516,
+        "tasks": [
+          {
+            "label": "Barbarian Agility Course Lap",
+            "varp": 1178,
+            "bit": 12
+          },
+          {
+            "label": "Mix Superantipoison",
+            "varp": 1178,
+            "bit": 13
+          },
+          {
+            "label": "Enter the Ranging Guild",
+            "varp": 1178,
+            "bit": 14
+          },
+          {
+            "label": "Grapple from Water Obelisk",
+            "varp": 1178,
+            "bit": 15
+          },
+          {
+            "label": "Catch and Cook Bass",
+            "varp": 1178,
+            "bit": 16
+          },
+          {
+            "label": "Teleport to Camelot",
+            "varp": 1178,
+            "bit": 17
+          },
+          {
+            "label": "String Maple Shortbow in Seers' Bank",
+            "varp": 1178,
+            "bit": 18
+          },
+          {
+            "label": "Pick Limpwurt in Catherby",
+            "varp": 1178,
+            "bit": 19
+          },
+          {
+            "label": "Make a Mind Helm",
+            "varp": 1178,
+            "bit": 20
+          },
+          {
+            "label": "Kill a Fire Giant",
+            "varp": 1178,
+            "bit": 21
+          },
+          {
+            "label": "Barbarian Assault Wave",
+            "varp": 1178,
+            "bit": 22
+          },
+          {
+            "label": "Steal from Hemenster Chest",
+            "varp": 1178,
+            "bit": 23
+          },
+          {
+            "label": "Fairy Ring to McGrubor's Woods",
+            "varp": 1178,
+            "bit": 24
+          },
+          {
+            "label": "Mine Coal",
+            "varp": 1178,
+            "bit": 25
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4477,
+        "complete_min": 1,
+        "reward_varbit": 4517,
+        "tasks": [
+          {
+            "label": "Fish a Leaping Sturgeon",
+            "varp": 1178,
+            "bit": 26
+          },
+          {
+            "label": "Seers' Village Rooftop",
+            "varp": 1178,
+            "bit": 27
+          },
+          {
+            "label": "Yew Longbow from Scratch",
+            "varp": 1178,
+            "bit": 28
+          },
+          {
+            "label": "Piety in the Courthouse",
+            "varp": 1178,
+            "bit": 29
+          },
+          {
+            "label": "Charge Water Orb",
+            "varp": 1178,
+            "bit": 30
+          },
+          {
+            "label": "Burn Maple logs with a bow",
+            "varp": 1178,
+            "bit": 31
+          },
+          {
+            "label": "Kill a Shadow Hound",
+            "varp": 1179,
+            "bit": 0
+          },
+          {
+            "label": "Kill a Mithril Dragon",
+            "varp": 1179,
+            "bit": 1
+          },
+          {
+            "label": "Purchase Granite Body",
+            "varp": 1179,
+            "bit": 2
+          },
+          {
+            "label": "Fancy Stone Decoration",
+            "varp": 1179,
+            "bit": 3
+          },
+          {
+            "label": "Smith an Adamant Spear",
+            "varp": 1179,
+            "bit": 4
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4478,
+        "complete_min": 1,
+        "reward_varbit": 4518,
+        "tasks": [
+          {
+            "label": "Level 5 each Role",
+            "varp": 1179,
+            "bit": 5
+          },
+          {
+            "label": "Dwarf Weed in Catherby",
+            "varp": 1179,
+            "bit": 6
+          },
+          {
+            "label": "5 Sharks Caught and Cooked in Catherby",
+            "varp": 1179,
+            "bit": 7
+          },
+          {
+            "label": "Stamina Mix on the Bank",
+            "varp": 1179,
+            "bit": 8
+          },
+          {
+            "label": "Smith Rune Hasta",
+            "varp": 1179,
+            "bit": 9
+          },
+          {
+            "label": "Magic Pyre Ship",
+            "varp": 1179,
+            "bit": 10
+          },
+          {
+            "label": "Teleport to Catherby",
+            "varp": 1179,
+            "bit": 11
+          }
+        ]
+      }
+    }
+  },
+  "karamja": {
+    "name": "Karamja",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 3578,
+        "complete_min": 2,
+        "reward_varbit": 3577,
+        "tasks": [
+          {
+            "label": "Pick 5 Bananas",
+            "varbit": 3566,
+            "min_done": 5
+          },
+          {
+            "label": "Swing Rope to Moss Giant Isle",
+            "varbit": 3567,
+            "min_done": 1
+          },
+          {
+            "label": "Mine gold",
+            "varbit": 3568,
+            "min_done": 1
+          },
+          {
+            "label": "Travel to Port Sarim",
+            "varbit": 3569,
+            "min_done": 1
+          },
+          {
+            "label": "Travel to Ardougne",
+            "varbit": 3570,
+            "min_done": 1
+          },
+          {
+            "label": "Explore Cairn Isle",
+            "varbit": 3571,
+            "min_done": 1
+          },
+          {
+            "label": "Fish North of Banana Plantation",
+            "varbit": 3572,
+            "min_done": 1
+          },
+          {
+            "label": "Pickup 5 Seaweed",
+            "varbit": 3573,
+            "min_done": 5
+          },
+          {
+            "label": "Attempt the Fight Cave or TzHaar Fight Pits",
+            "varbit": 3574,
+            "min_done": 1
+          },
+          {
+            "label": "Kill Jogre in Pothole Dungeon",
+            "varbit": 3575,
+            "min_done": 1
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 3599,
+        "complete_min": 2,
+        "reward_varbit": 3598,
+        "tasks": [
+          {
+            "label": "Claim a ticket in The Agility Arena",
+            "varbit": 3579,
+            "min_done": 1
+          },
+          {
+            "label": "Discover Hidden Wall in Volcano",
+            "varbit": 3580,
+            "min_done": 1
+          },
+          {
+            "label": "Enter Crandor",
+            "varbit": 3581,
+            "min_done": 1
+          },
+          {
+            "label": "Use Vigroy & Hajedy's Cart Service",
+            "varbit": 3582,
+            "min_done": 1
+          },
+          {
+            "label": "Earn 100% Favour in Tai Bwo Wannai Cleanup",
+            "varbit": 3583,
+            "min_done": 1
+          },
+          {
+            "label": "Cook a Spider on Stick",
+            "varbit": 3584,
+            "min_done": 1
+          },
+          {
+            "label": "Mine Red Topaz",
+            "varbit": 3585,
+            "min_done": 1
+          },
+          {
+            "label": "Cut a Teak Tree",
+            "varbit": 3586,
+            "min_done": 1
+          },
+          {
+            "label": "Cut a Mahogany Tree",
+            "varbit": 3587,
+            "min_done": 1
+          },
+          {
+            "label": "Catch a Karambwan",
+            "varbit": 3588,
+            "min_done": 1
+          },
+          {
+            "label": "Exchange Gems with Safta Doc",
+            "varbit": 3589,
+            "min_done": 1
+          },
+          {
+            "label": "Use Gnome Glider",
+            "varbit": 3590,
+            "min_done": 1
+          },
+          {
+            "label": "Grow a Healthy Fruit Tree",
+            "varbit": 3591,
+            "min_done": 1
+          },
+          {
+            "label": "Trap a Horned Graahk",
+            "varbit": 3592,
+            "min_done": 1
+          },
+          {
+            "label": "Chop Vines in Brimhaven Dungeon",
+            "varbit": 3593,
+            "min_done": 1
+          },
+          {
+            "label": "Cross The Lava in Brimhaven Dungeon",
+            "varbit": 3594,
+            "min_done": 1
+          },
+          {
+            "label": "Climb The Stairs in Brimhaven Dungeon",
+            "varbit": 3595,
+            "min_done": 1
+          },
+          {
+            "label": "Travel to Port Khazard",
+            "varbit": 3596,
+            "min_done": 1
+          },
+          {
+            "label": "Charter a Ship in The Shipyard",
+            "varbit": 3597,
+            "min_done": 1
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 3611,
+        "complete_min": 2,
+        "reward_varbit": 3610,
+        "tasks": [
+          {
+            "label": "Fight Pit Champion",
+            "varbit": 3600,
+            "min_done": 1
+          },
+          {
+            "label": "Kill Ket-Zek",
+            "varbit": 3601,
+            "min_done": 1
+          },
+          {
+            "label": "Eat Oomlie Wrap",
+            "varbit": 3602,
+            "min_done": 1
+          },
+          {
+            "label": "Craft Nature Rune",
+            "varbit": 3603,
+            "min_done": 1
+          },
+          {
+            "label": "Thoroughly Cook Karambwan",
+            "varbit": 3604,
+            "min_done": 1
+          },
+          {
+            "label": "Kill a Deathwing",
+            "varbit": 3605,
+            "min_done": 1
+          },
+          {
+            "label": "Use Crossbow Shortcut",
+            "varbit": 3606,
+            "min_done": 1
+          },
+          {
+            "label": "Collect 5 Palm Leaves",
+            "varbit": 3607,
+            "min_done": 5
+          },
+          {
+            "label": "Get Task From Duradel",
+            "varbit": 3608,
+            "min_done": 1
+          },
+          {
+            "label": "Kill Metal Dragon",
+            "varbit": 3609,
+            "min_done": 1
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4566,
+        "complete_min": 1,
+        "reward_varbit": 4567,
+        "tasks": [
+          {
+            "label": "Craft 56 Nature Runes",
+            "varp": 1200,
+            "bit": 1
+          },
+          {
+            "label": "Equip Fire / Infernal Cape",
+            "varp": 1200,
+            "bit": 2
+          },
+          {
+            "label": "Check Palm Tree Health",
+            "varp": 1200,
+            "bit": 3
+          },
+          {
+            "label": "Create Antivenom Potion",
+            "varp": 1200,
+            "bit": 4
+          },
+          {
+            "label": "Check Calquat Tree Health",
+            "varp": 1200,
+            "bit": 5
+          }
+        ]
+      }
+    }
+  },
+  "kourend": {
+    "name": "Kourend & Kebos",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 7925,
+        "complete_min": 1,
+        "reward_varbit": 7929,
+        "tasks": [
+          {
+            "label": "Mine Iron Ore",
+            "varp": 2085,
+            "bit": 1
+          },
+          {
+            "label": "Kill Sand Crab",
+            "varp": 2085,
+            "bit": 2
+          },
+          {
+            "label": "Hand In A Book",
+            "varp": 2085,
+            "bit": 3
+          },
+          {
+            "label": "Steal Some Fruit",
+            "varp": 2085,
+            "bit": 4
+          },
+          {
+            "label": "Browse The Warrens Store",
+            "varp": 2085,
+            "bit": 5
+          },
+          {
+            "label": "Boat To Land's End",
+            "varp": 2085,
+            "bit": 6
+          },
+          {
+            "label": "Pray At Kourend Castle",
+            "varp": 2085,
+            "bit": 7
+          },
+          {
+            "label": "Dig Up Some Saltpetre",
+            "varp": 2085,
+            "bit": 8
+          },
+          {
+            "label": "Hosidius House",
+            "varp": 2085,
+            "bit": 9
+          },
+          {
+            "label": "Run the Agility Course",
+            "varp": 2085,
+            "bit": 10
+          },
+          {
+            "label": "Make A Strength Potion",
+            "varp": 2085,
+            "bit": 11
+          },
+          {
+            "label": "Fish A Trout",
+            "varp": 2085,
+            "bit": 12
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 7926,
+        "complete_min": 1,
+        "reward_varbit": 7930,
+        "tasks": [
+          {
+            "label": "Fairy Ring To Mount Karuulm",
+            "varp": 2085,
+            "bit": 25
+          },
+          {
+            "label": "Kill A Lizardman",
+            "varp": 2085,
+            "bit": 13
+          },
+          {
+            "label": "Travel With Kharedst's Memoirs",
+            "varp": 2085,
+            "bit": 14
+          },
+          {
+            "label": "Mine volcanic sulphur",
+            "varp": 2085,
+            "bit": 15
+          },
+          {
+            "label": "Enter The Farming Guild",
+            "varp": 2085,
+            "bit": 21
+          },
+          {
+            "label": "Arceuus Spellbook",
+            "varp": 2085,
+            "bit": 16
+          },
+          {
+            "label": "Repair Crane",
+            "varp": 2085,
+            "bit": 17
+          },
+          {
+            "label": "Deliver intelligence",
+            "varp": 2085,
+            "bit": 18
+          },
+          {
+            "label": "Catch A Bluegill",
+            "varp": 2085,
+            "bit": 19
+          },
+          {
+            "label": "Leap the boulder",
+            "varp": 2085,
+            "bit": 22
+          },
+          {
+            "label": "Subdue the Wintertodt",
+            "varp": 2085,
+            "bit": 20
+          },
+          {
+            "label": "Catch A Chinchompa",
+            "varp": 2085,
+            "bit": 23
+          },
+          {
+            "label": "Chop Mahogany Tree",
+            "varp": 2085,
+            "bit": 24
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 7927,
+        "complete_min": 1,
+        "reward_varbit": 7931,
+        "tasks": [
+          {
+            "label": "Enter the woodcutting guild",
+            "varp": 2085,
+            "bit": 26
+          },
+          {
+            "label": "Smelt some adamantite",
+            "varp": 2085,
+            "bit": 27
+          },
+          {
+            "label": "Kill a lizardman shaman",
+            "varp": 2085,
+            "bit": 28
+          },
+          {
+            "label": "Mine some lovakite",
+            "varp": 2085,
+            "bit": 29
+          },
+          {
+            "label": "Plant some logavano seeds",
+            "varp": 2085,
+            "bit": 31
+          },
+          {
+            "label": "Kill a zombie in the crypt",
+            "varp": 2085,
+            "bit": 30
+          },
+          {
+            "label": "Teleport to Xeric's Heart",
+            "varp": 2086,
+            "bit": 0
+          },
+          {
+            "label": "Deliver an artifact",
+            "varp": 2086,
+            "bit": 1
+          },
+          {
+            "label": "Slay a wyrm",
+            "varp": 2086,
+            "bit": 2
+          },
+          {
+            "label": "Cast Monster Examine",
+            "varp": 2086,
+            "bit": 3
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 7928,
+        "complete_min": 1,
+        "reward_varbit": 7932,
+        "tasks": [
+          {
+            "label": "Craft Blood Rune",
+            "varp": 2086,
+            "bit": 4
+          },
+          {
+            "label": "Chop Redwood Logs",
+            "varp": 2086,
+            "bit": 5
+          },
+          {
+            "label": "Defeat Skotizo",
+            "varp": 2086,
+            "bit": 6
+          },
+          {
+            "label": "Catch And Cook Anglerfish",
+            "varp": 2086,
+            "bit": 7
+          },
+          {
+            "label": "Kill Hydra",
+            "varp": 2086,
+            "bit": 8
+          },
+          {
+            "label": "Ape Atoll Teleport Tablet",
+            "varp": 2086,
+            "bit": 9
+          },
+          {
+            "label": "Complete Chambers Of Xeric Raid",
+            "varp": 2086,
+            "bit": 10
+          },
+          {
+            "label": "Battlestaff From Scratch",
+            "varp": 2086,
+            "bit": 11
+          }
+        ]
+      }
+    }
+  },
+  "lumbridge": {
+    "name": "Lumbridge & Draynor",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4495,
+        "complete_min": 1,
+        "reward_varbit": 4535,
+        "tasks": [
+          {
+            "label": "Draynor Rooftops",
+            "varp": 1194,
+            "bit": 1
+          },
+          {
+            "label": "Kill Cave Bug",
+            "varp": 1194,
+            "bit": 2
+          },
+          {
+            "label": "Rune Essence Mine",
+            "varp": 1194,
+            "bit": 3
+          },
+          {
+            "label": "Craft Water Runes",
+            "varp": 1194,
+            "bit": 4
+          },
+          {
+            "label": "Learn Age from Hans",
+            "varp": 1194,
+            "bit": 5
+          },
+          {
+            "label": "Pickpocket Man or Woman",
+            "varp": 1194,
+            "bit": 6
+          },
+          {
+            "label": "Chop and Burn Oak Logs",
+            "varp": 1194,
+            "bit": 7
+          },
+          {
+            "label": "Kill Zombie in Draynor Sewers",
+            "varp": 1194,
+            "bit": 8
+          },
+          {
+            "label": "Fish Anchovies in Al-Kharid",
+            "varp": 1194,
+            "bit": 9
+          },
+          {
+            "label": "Cooking Bread",
+            "varp": 1194,
+            "bit": 10
+          },
+          {
+            "label": "Mine Iron in Al-Kharid",
+            "varp": 1194,
+            "bit": 11
+          },
+          {
+            "label": "Enter the HAM Hideout",
+            "varp": 1194,
+            "bit": 12
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4496,
+        "complete_min": 1,
+        "reward_varbit": 4536,
+        "tasks": [
+          {
+            "label": "Al Kharid Rooftop Course",
+            "varp": 1194,
+            "bit": 13
+          },
+          {
+            "label": "Grapple River Lum",
+            "varp": 1194,
+            "bit": 14
+          },
+          {
+            "label": "Ava's Accumulator",
+            "varp": 1194,
+            "bit": 15
+          },
+          {
+            "label": "Travel to Wizards' Tower by Fairy Ring",
+            "varp": 1194,
+            "bit": 16
+          },
+          {
+            "label": "Teleport to Lumbridge",
+            "varp": 1194,
+            "bit": 17
+          },
+          {
+            "label": "Catch Salmon",
+            "varp": 1194,
+            "bit": 18
+          },
+          {
+            "label": "Craft a coif in the cow pen",
+            "varp": 1194,
+            "bit": 19
+          },
+          {
+            "label": "Chop Willow",
+            "varp": 1194,
+            "bit": 20
+          },
+          {
+            "label": "Pickpocket Master Gardener",
+            "varp": 1194,
+            "bit": 21
+          },
+          {
+            "label": "Slayer Task from Chaeldar",
+            "varp": 1194,
+            "bit": 22
+          },
+          {
+            "label": "Catch Essence or Eclectic Imp",
+            "varp": 1194,
+            "bit": 23
+          },
+          {
+            "label": "Craft Lava Runes",
+            "varp": 1194,
+            "bit": 24
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4497,
+        "complete_min": 1,
+        "reward_varbit": 4537,
+        "tasks": [
+          {
+            "label": "Bones to Peaches Palace",
+            "varp": 1194,
+            "bit": 25
+          },
+          {
+            "label": "Jutting Wall",
+            "varp": 1194,
+            "bit": 26
+          },
+          {
+            "label": "56 Cosmic Runes",
+            "varp": 1194,
+            "bit": 27
+          },
+          {
+            "label": "Waka to Edgeville",
+            "varp": 1194,
+            "bit": 28
+          },
+          {
+            "label": "100 Tears",
+            "varp": 1194,
+            "bit": 29
+          },
+          {
+            "label": "Dorgesh Train",
+            "varp": 1194,
+            "bit": 30
+          },
+          {
+            "label": "Barrows Gloves",
+            "varp": 1194,
+            "bit": 31
+          },
+          {
+            "label": "Belladonna",
+            "varp": 1195,
+            "bit": 0
+          },
+          {
+            "label": "Mining Helmet",
+            "varp": 1195,
+            "bit": 1
+          },
+          {
+            "label": "Smite Altar",
+            "varp": 1195,
+            "bit": 2
+          },
+          {
+            "label": "Power Amulet",
+            "varp": 1195,
+            "bit": 3
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4498,
+        "complete_min": 1,
+        "reward_varbit": 4538,
+        "tasks": [
+          {
+            "label": "Dorgesh-Kaan Rich Chest",
+            "varp": 1195,
+            "bit": 4
+          },
+          {
+            "label": "Grapple Dorgesh-Kaan Pylon",
+            "varp": 1195,
+            "bit": 5
+          },
+          {
+            "label": "Chop Magics",
+            "varp": 1195,
+            "bit": 6
+          },
+          {
+            "label": "Adamantite Platebody",
+            "varp": 1195,
+            "bit": 7
+          },
+          {
+            "label": "140 Water Runes",
+            "varp": 1195,
+            "bit": 8
+          },
+          {
+            "label": "Quest Cape Emote",
+            "varp": 1195,
+            "bit": 9
+          }
+        ]
+      }
+    }
+  },
+  "morytania": {
+    "name": "Morytania",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4487,
+        "complete_min": 1,
+        "reward_varbit": 4527,
+        "tasks": [
+          {
+            "label": "Craft Snelm",
+            "varp": 1180,
+            "bit": 1
+          },
+          {
+            "label": "Cook Thin Snail",
+            "varp": 1180,
+            "bit": 2
+          },
+          {
+            "label": "Mazchna Slayer Task",
+            "varp": 1180,
+            "bit": 3
+          },
+          {
+            "label": "Kill Banshee",
+            "varp": 1180,
+            "bit": 4
+          },
+          {
+            "label": "Sbott Tanning Hide",
+            "varp": 1180,
+            "bit": 5
+          },
+          {
+            "label": "Enter Mort Myre Swamp",
+            "varp": 1180,
+            "bit": 6
+          },
+          {
+            "label": "Kill Ghoul",
+            "varp": 1180,
+            "bit": 7
+          },
+          {
+            "label": "Place Scarecrow",
+            "varp": 1180,
+            "bit": 8
+          },
+          {
+            "label": "Offer Bonemeal",
+            "varp": 1180,
+            "bit": 9
+          },
+          {
+            "label": "Kill Werewolf in Human Form",
+            "varp": 1180,
+            "bit": 10
+          },
+          {
+            "label": "Restore Prayer",
+            "varp": 1180,
+            "bit": 11
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4488,
+        "complete_min": 1,
+        "reward_varbit": 4528,
+        "tasks": [
+          {
+            "label": "Swamp Lizard",
+            "varp": 1180,
+            "bit": 12
+          },
+          {
+            "label": "Canifis Rooftop Course",
+            "varp": 1180,
+            "bit": 13
+          },
+          {
+            "label": "Hollow Tree",
+            "varp": 1180,
+            "bit": 14
+          },
+          {
+            "label": "Dragontooth Island",
+            "varp": 1180,
+            "bit": 15
+          },
+          {
+            "label": "Terror Dog",
+            "varp": 1180,
+            "bit": 16
+          },
+          {
+            "label": "Trouble Brewing",
+            "varp": 1180,
+            "bit": 17
+          },
+          {
+            "label": "Swamp Boaty",
+            "varp": 1180,
+            "bit": 18
+          },
+          {
+            "label": "Cannonballs",
+            "varp": 1180,
+            "bit": 19
+          },
+          {
+            "label": "Fever Spider",
+            "varp": 1180,
+            "bit": 20
+          },
+          {
+            "label": "Ectophial",
+            "varp": 1180,
+            "bit": 21
+          },
+          {
+            "label": "Guthix Balance",
+            "varp": 1180,
+            "bit": 22
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4489,
+        "complete_min": 1,
+        "reward_varbit": 4529,
+        "tasks": [
+          {
+            "label": "Kharyrll Portal",
+            "varp": 1180,
+            "bit": 23
+          },
+          {
+            "label": "Advanced Spike Chain",
+            "varp": 1180,
+            "bit": 24
+          },
+          {
+            "label": "Harmony Watermelons",
+            "varp": 1180,
+            "bit": 25
+          },
+          {
+            "label": "Chop and Burn Mahogany",
+            "varp": 1180,
+            "bit": 26
+          },
+          {
+            "label": "Hard Temple Trekk",
+            "varp": 1180,
+            "bit": 27
+          },
+          {
+            "label": "Kill Cave Horror",
+            "varp": 1180,
+            "bit": 28
+          },
+          {
+            "label": "Bittercap Mushrooms",
+            "varp": 1180,
+            "bit": 29
+          },
+          {
+            "label": "Nature Grotto Piety",
+            "varp": 1180,
+            "bit": 30
+          },
+          {
+            "label": "Shortcut Over the Salve",
+            "varp": 1181,
+            "bit": 1
+          },
+          {
+            "label": "Haunted Mithril Ore",
+            "varp": 1181,
+            "bit": 2
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4490,
+        "complete_min": 1,
+        "reward_varbit": 4530,
+        "tasks": [
+          {
+            "label": "Grab Shark",
+            "varp": 1181,
+            "bit": 3
+          },
+          {
+            "label": "Cremate Shade Remains",
+            "varp": 1181,
+            "bit": 4
+          },
+          {
+            "label": "Fertilize Herb Patch",
+            "varp": 1181,
+            "bit": 5
+          },
+          {
+            "label": "Craft Black D'hide Body",
+            "varp": 1181,
+            "bit": 6
+          },
+          {
+            "label": "Kill Abyssal Demon",
+            "varp": 1181,
+            "bit": 7
+          },
+          {
+            "label": "Barrows Looting",
+            "varp": 1181,
+            "bit": 8
+          }
+        ]
+      }
+    }
+  },
+  "varrock": {
+    "name": "Varrock",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4479,
+        "complete_min": 1,
+        "reward_varbit": 4519,
+        "tasks": [
+          {
+            "label": "Browse Thessalia's Store",
+            "varp": 1176,
+            "bit": 1
+          },
+          {
+            "label": "Teleport to Essence Mine",
+            "varp": 1176,
+            "bit": 2
+          },
+          {
+            "label": "Mine Iron South East",
+            "varp": 1176,
+            "bit": 3
+          },
+          {
+            "label": "Make Plank",
+            "varp": 1176,
+            "bit": 4
+          },
+          {
+            "label": "Stronghold Second Floor",
+            "varp": 1176,
+            "bit": 5
+          },
+          {
+            "label": "Jump the Fence",
+            "varp": 1176,
+            "bit": 6
+          },
+          {
+            "label": "Chop Down Dying Tree",
+            "varp": 1176,
+            "bit": 7
+          },
+          {
+            "label": "Buy Newspaper",
+            "varp": 1176,
+            "bit": 8
+          },
+          {
+            "label": "Give a Dog a Bone",
+            "varp": 1176,
+            "bit": 9
+          },
+          {
+            "label": "Spin a Bowl in Barbarian Village",
+            "varp": 1176,
+            "bit": 10
+          },
+          {
+            "label": "Speak to Haig Halen",
+            "varp": 1176,
+            "bit": 11
+          },
+          {
+            "label": "Craft an Earth Rune",
+            "varp": 1176,
+            "bit": 12
+          },
+          {
+            "label": "Fish a Trout",
+            "varp": 1176,
+            "bit": 13
+          },
+          {
+            "label": "Steal from the Tea Stall",
+            "varp": 1176,
+            "bit": 14
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4480,
+        "complete_min": 1,
+        "reward_varbit": 4520,
+        "tasks": [
+          {
+            "label": "Apothecary Strength Potion",
+            "varp": 1176,
+            "bit": 15
+          },
+          {
+            "label": "Enter Champions' Guild",
+            "varp": 1176,
+            "bit": 16
+          },
+          {
+            "label": "Select Cat's Colour",
+            "varp": 1176,
+            "bit": 18
+          },
+          {
+            "label": "Use The Spirit Tree",
+            "varp": 1176,
+            "bit": 19
+          },
+          {
+            "label": "Use 4 Stronghold Emotes",
+            "varp": 1176,
+            "bit": 20
+          },
+          {
+            "label": "Enter The Tolna Dungeon",
+            "varp": 1176,
+            "bit": 21
+          },
+          {
+            "label": "Teleport to The Digsite",
+            "varp": 1176,
+            "bit": 22
+          },
+          {
+            "label": "Teleport to Varrock",
+            "varp": 1176,
+            "bit": 23
+          },
+          {
+            "label": "Slayer Task From Vannaka",
+            "varp": 1176,
+            "bit": 24
+          },
+          {
+            "label": "Make 20 Mahogany Planks",
+            "varp": 1176,
+            "bit": 25
+          },
+          {
+            "label": "Pick a White Fruit",
+            "varp": 1176,
+            "bit": 26
+          },
+          {
+            "label": "Leave Varrock in a Balloon",
+            "varp": 1176,
+            "bit": 27
+          },
+          {
+            "label": "Rooftop Course Lap",
+            "varp": 1176,
+            "bit": 28
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4481,
+        "complete_min": 1,
+        "reward_varbit": 4521,
+        "tasks": [
+          {
+            "label": "Trade for A Spottier Cape",
+            "varp": 1176,
+            "bit": 29
+          },
+          {
+            "label": "Speak with Orlando With 153+ Kudos",
+            "varp": 1176,
+            "bit": 30
+          },
+          {
+            "label": "Edgeville Wakka",
+            "varp": 1176,
+            "bit": 31
+          },
+          {
+            "label": "Teleport to Paddewwa",
+            "varp": 1177,
+            "bit": 0
+          },
+          {
+            "label": "Teleport with Skull Sceptre",
+            "varp": 1177,
+            "bit": 1
+          },
+          {
+            "label": "Cut and Burn Yew Logs Atop the Church",
+            "varp": 1177,
+            "bit": 2
+          },
+          {
+            "label": "Fancy Stone",
+            "varp": 1177,
+            "bit": 3
+          },
+          {
+            "label": "Yew Roots",
+            "varp": 1177,
+            "bit": 4
+          },
+          {
+            "label": "Altar Smited",
+            "varp": 1177,
+            "bit": 5
+          },
+          {
+            "label": "Obstacle Pipe",
+            "varp": 1177,
+            "bit": 6
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4482,
+        "complete_min": 1,
+        "reward_varbit": 4522,
+        "tasks": [
+          {
+            "label": "Make Super Combat",
+            "varp": 1177,
+            "bit": 7
+          },
+          {
+            "label": "Plank Make",
+            "varp": 1177,
+            "bit": 8
+          },
+          {
+            "label": "Summer Pie",
+            "varp": 1177,
+            "bit": 9
+          },
+          {
+            "label": "Smith and Fletch 10 Rune Darts",
+            "varp": 1177,
+            "bit": 10
+          },
+          {
+            "label": "Craft 100 Earth runes",
+            "varp": 1177,
+            "bit": 11
+          }
+        ]
+      }
+    }
+  },
+  "western": {
+    "name": "Western Provinces",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4471,
+        "complete_min": 1,
+        "reward_varbit": 4511,
+        "tasks": [
+          {
+            "label": "Copper Longtail",
+            "varp": 1182,
+            "bit": 1
+          },
+          {
+            "label": "Novice Pest Control",
+            "varp": 1182,
+            "bit": 2
+          },
+          {
+            "label": "Mine Iron",
+            "varp": 1182,
+            "bit": 3
+          },
+          {
+            "label": "Gnome Agility Course",
+            "varp": 1182,
+            "bit": 4
+          },
+          {
+            "label": "Gnome Ball Goal",
+            "varp": 1182,
+            "bit": 5
+          },
+          {
+            "label": "Chompy Bird Hat",
+            "varp": 1182,
+            "bit": 6
+          },
+          {
+            "label": "Teleport to Pest Control",
+            "varp": 1182,
+            "bit": 7
+          },
+          {
+            "label": "Collect Swamp Toad",
+            "varp": 1182,
+            "bit": 8
+          },
+          {
+            "label": "Brimstail Essence Teleport",
+            "varp": 1182,
+            "bit": 9
+          },
+          {
+            "label": "Fletch Oak Shortbow in Gnome Stronghold",
+            "varp": 1182,
+            "bit": 10
+          },
+          {
+            "label": "Kill Terrorbird",
+            "varp": 1182,
+            "bit": 11
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4472,
+        "complete_min": 1,
+        "reward_varbit": 4512,
+        "tasks": [
+          {
+            "label": "Agility Shortcut To Otto",
+            "varp": 1182,
+            "bit": 12
+          },
+          {
+            "label": "Spirit Tree To Gnome Stronghold",
+            "varp": 1182,
+            "bit": 13
+          },
+          {
+            "label": "Spined Larupia",
+            "varp": 1182,
+            "bit": 14
+          },
+          {
+            "label": "Bass On Ape Atoll",
+            "varp": 1182,
+            "bit": 15
+          },
+          {
+            "label": "Teaks On Ape Atoll",
+            "varp": 1182,
+            "bit": 16
+          },
+          {
+            "label": "Intermediate Pest Control",
+            "varp": 1182,
+            "bit": 17
+          },
+          {
+            "label": "Glider To Feldip Hills",
+            "varp": 1182,
+            "bit": 18
+          },
+          {
+            "label": "Chompy Bird Hat",
+            "varp": 1182,
+            "bit": 19
+          },
+          {
+            "label": "Eagle To Feldip Hills",
+            "varp": 1182,
+            "bit": 20
+          },
+          {
+            "label": "Chocolate Bomb",
+            "varp": 1182,
+            "bit": 21
+          },
+          {
+            "label": "Gnome Restaurant Delivery",
+            "varp": 1182,
+            "bit": 22
+          },
+          {
+            "label": "Crystal Saw",
+            "varp": 1182,
+            "bit": 23
+          },
+          {
+            "label": "Gold Under The Grand Tree",
+            "varp": 1182,
+            "bit": 24
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4473,
+        "complete_min": 1,
+        "reward_varbit": 4513,
+        "tasks": [
+          {
+            "label": "Kill Elf With Crystal Bow",
+            "varp": 1182,
+            "bit": 25
+          },
+          {
+            "label": "Catch And Cook Monkfish",
+            "varp": 1182,
+            "bit": 26
+          },
+          {
+            "label": "Veteran Pest Control",
+            "varp": 1182,
+            "bit": 27
+          },
+          {
+            "label": "Dashing Kebbit",
+            "varp": 1182,
+            "bit": 28
+          },
+          {
+            "label": "Ape Atoll Agility Course",
+            "varp": 1182,
+            "bit": 29
+          },
+          {
+            "label": "Mahogany On Ape Atoll",
+            "varp": 1182,
+            "bit": 30
+          },
+          {
+            "label": "Mine Adamantite in Tirannwn",
+            "varp": 1182,
+            "bit": 31
+          },
+          {
+            "label": "Lletya Palm tree",
+            "varp": 1183,
+            "bit": 0
+          },
+          {
+            "label": "Chompy Bird Hat",
+            "varp": 1183,
+            "bit": 1
+          },
+          {
+            "label": "Isafdar Painting In POH",
+            "varp": 1183,
+            "bit": 2
+          },
+          {
+            "label": "Kill Zulrah",
+            "varp": 1183,
+            "bit": 3
+          },
+          {
+            "label": "Teleport To Ape Atoll",
+            "varp": 1183,
+            "bit": 4
+          },
+          {
+            "label": "Pickpocket A Gnome",
+            "varp": 1183,
+            "bit": 5
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4474,
+        "complete_min": 1,
+        "reward_varbit": 4514,
+        "tasks": [
+          {
+            "label": "Magic Longbow In Tirannwn",
+            "varp": 1183,
+            "bit": 6
+          },
+          {
+            "label": "Thermonuclear Smoke Devil",
+            "varp": 1183,
+            "bit": 7
+          },
+          {
+            "label": "Prissy Scilla's Protection",
+            "varp": 1183,
+            "bit": 8
+          },
+          {
+            "label": "Advanced Elven Shortcut",
+            "varp": 1183,
+            "bit": 9
+          },
+          {
+            "label": "Equip Full Void Set",
+            "varp": 1183,
+            "bit": 12
+          },
+          {
+            "label": "Chompy Bird Hat",
+            "varp": 1183,
+            "bit": 13
+          },
+          {
+            "label": "Pickpocket An Elf",
+            "varp": 1183,
+            "bit": 14
+          }
+        ]
+      }
+    }
+  },
+  "wilderness": {
+    "name": "Wilderness",
+    "tiers": {
+      "easy": {
+        "complete_varbit": 4466,
+        "complete_min": 1,
+        "reward_varbit": 4507,
+        "tasks": [
+          {
+            "label": "Free Low Alchemy",
+            "varp": 1192,
+            "bit": 1
+          },
+          {
+            "label": "Wilderness Lever",
+            "varp": 1192,
+            "bit": 2
+          },
+          {
+            "label": "Pray at Chaos Altar",
+            "varp": 1192,
+            "bit": 3
+          },
+          {
+            "label": "Chaos RC Altar",
+            "varp": 1192,
+            "bit": 4
+          },
+          {
+            "label": "Mammoth",
+            "varp": 1192,
+            "bit": 5
+          },
+          {
+            "label": "Earth Warrior",
+            "varp": 1192,
+            "bit": 6
+          },
+          {
+            "label": "Demonic Ruins",
+            "varp": 1192,
+            "bit": 7
+          },
+          {
+            "label": "The Lair",
+            "varp": 1192,
+            "bit": 8
+          },
+          {
+            "label": "Spider Eggs",
+            "varp": 1192,
+            "bit": 9
+          },
+          {
+            "label": "Iron Ore",
+            "varp": 1192,
+            "bit": 10
+          },
+          {
+            "label": "Enter the Abyss",
+            "varp": 1192,
+            "bit": 11
+          },
+          {
+            "label": "Team Cape",
+            "varp": 1192,
+            "bit": 12
+          }
+        ]
+      },
+      "medium": {
+        "complete_varbit": 4467,
+        "complete_min": 1,
+        "reward_varbit": 4508,
+        "tasks": [
+          {
+            "label": "Mine Mithril",
+            "varp": 1192,
+            "bit": 13
+          },
+          {
+            "label": "Ent Yew",
+            "varp": 1192,
+            "bit": 14
+          },
+          {
+            "label": "Enter Wilderness God Wars",
+            "varp": 1192,
+            "bit": 15
+          },
+          {
+            "label": "Wilderness Agility Course",
+            "varp": 1192,
+            "bit": 16
+          },
+          {
+            "label": "Kill Green Dragon",
+            "varp": 1192,
+            "bit": 18
+          },
+          {
+            "label": "Kill Ankou",
+            "varp": 1192,
+            "bit": 19
+          },
+          {
+            "label": "Earth Orb",
+            "varp": 1192,
+            "bit": 20
+          },
+          {
+            "label": "Kill Bloodveld in God Wars Dungeon",
+            "varp": 1192,
+            "bit": 21
+          },
+          {
+            "label": "Emblem Trader",
+            "varp": 1192,
+            "bit": 22
+          },
+          {
+            "label": "Gold Helmet in Resource Area",
+            "varp": 1192,
+            "bit": 23
+          },
+          {
+            "label": "Muddy Chest",
+            "varp": 1192,
+            "bit": 24
+          }
+        ]
+      },
+      "hard": {
+        "complete_varbit": 4468,
+        "complete_min": 1,
+        "reward_varbit": 4509,
+        "tasks": [
+          {
+            "label": "God Spell on Player",
+            "varp": 1192,
+            "bit": 25
+          },
+          {
+            "label": "Air Orb",
+            "varp": 1192,
+            "bit": 26
+          },
+          {
+            "label": "Black Salamander",
+            "varp": 1192,
+            "bit": 27
+          },
+          {
+            "label": "Adamant Scimitar in Resource Area",
+            "varp": 1192,
+            "bit": 28
+          },
+          {
+            "label": "Lava Dragon and Bury",
+            "varp": 1192,
+            "bit": 29
+          },
+          {
+            "label": "Chaos Elemental",
+            "varp": 1192,
+            "bit": 30
+          },
+          {
+            "label": "Three Bosses",
+            "varp": 1192,
+            "bit": 31
+          },
+          {
+            "label": "Agility Shortcut",
+            "varp": 1193,
+            "bit": 0
+          },
+          {
+            "label": "Spiritual Warrior",
+            "varp": 1193,
+            "bit": 1
+          },
+          {
+            "label": "Fishing a Raw Lava Eel",
+            "varp": 1193,
+            "bit": 2
+          }
+        ]
+      },
+      "elite": {
+        "complete_varbit": 4469,
+        "complete_min": 1,
+        "reward_varbit": 4510,
+        "tasks": [
+          {
+            "label": "Three bosses",
+            "varp": 1193,
+            "bit": 3
+          },
+          {
+            "label": "Teleport to Ghorrock",
+            "varp": 1193,
+            "bit": 5
+          },
+          {
+            "label": "Dark Crab in Resource Area",
+            "varp": 1193,
+            "bit": 7
+          },
+          {
+            "label": "Rune Scimitar in Resource Area",
+            "varp": 1193,
+            "bit": 8
+          },
+          {
+            "label": "Rogues' Castle Chest",
+            "varp": 1193,
+            "bit": 9
+          },
+          {
+            "label": "Spiritual Mage",
+            "varp": 1193,
+            "bit": 10
+          },
+          {
+            "label": "Chop and Burn Magic Logs",
+            "varp": 1193,
+            "bit": 11
+          }
+        ]
+      }
+    }
+  }
+}

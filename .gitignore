@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+venv/
+
+# Gradle / Java
+.gradle/
+plugin/.gradle/
+plugin/build/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local runtime / secrets (never commit)
+.env
+.env.*
+osrs-terminal-rpc.json
+credentials.properties
+runs/
